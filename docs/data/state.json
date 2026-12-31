@@ -4108,7 +4108,7 @@
   "ep_itre::STUDY_ECTI_ATA(2026)790572_EN": "c2d0f90d25ef47d6778f9e62ae56b4a12db070f6170aba8c881ccadf2bf24297",
   "veklep::KORNE28JTYAL": "7f7c4b8a57e2975d844d55a82a0d7641d154690933af56ceda1ecd8fa51867c8",
   "veklep::KORNE28J7YL9": "012e7a6f20ccbd54c3d9fe4e0a4e9969356df53921cfa24397986c119b63b4c3",
-  "veklep::KORNE28C29OH": "6e5965787acdbf73c3b4e8afb8710185e14083516157052c2ddf7a79345f467c",
+  "veklep::KORNE28C29OH": "10f5e2c78159f8bfad0dce0204c14c00e8b8c871f6398908c9ce2fd5afce1a9d",
   "psp_active_bills::380/0": "5fb25e98ba2d5c149f754f07faf4775b3bab5cadbd9073e64b438d72688aec93",
   "psp_new_docs::380/0": "5fb25e98ba2d5c149f754f07faf4775b3bab5cadbd9073e64b438d72688aec93",
   "eurlex_legislation::https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELLAR:0d7804f3-ed28-11f1-b745-01aa75ed71a1": "7b80abd9af5d2aa5dcf98bd392db8962cf7ec3b96b79d2c1fc1ce7fced13e369",
@@ -5571,5 +5571,6 @@
   "eurlex_legislation::https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELLAR:11689b58-0328-11f2-ac06-01aa75ed71a1": "192dbfba7734df7c00bb1e9b299098acec5ae5dd7da70cfa5d31270b778786bb",
   "eurlex_commission_proposals::https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELLAR:81904395-fdfb-11f1-b38b-01aa75ed71a1": "f8ea8eebe642111673ee46e5cda815a7fa8ea05cfb948c28da6fd5d323036689",
   "psp_active_bills::391/0": "db16be38372f187d7147609b0d0c8c54184fe66cda66a4dc50a9f580d5e28976",
-  "psp_new_docs::391/0": "db16be38372f187d7147609b0d0c8c54184fe66cda66a4dc50a9f580d5e28976"
+  "psp_new_docs::391/0": "db16be38372f187d7147609b0d0c8c54184fe66cda66a4dc50a9f580d5e28976",
+  "eurlex_commission_proposals::https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELLAR:4701f166-fec8-11f1-ac06-01aa75ed71a1": "94df61d943ce7df40d2d9dd9f30544edcf4bf36cfd9f37f5bf12cb2a172b0966"
 }
